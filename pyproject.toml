@@ -1,0 +1,2 @@
+[tool.vercel]
+entrypoint = "farmingShop.wsgi:application"
